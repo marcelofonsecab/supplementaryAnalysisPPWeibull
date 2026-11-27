@@ -1,0 +1,18 @@
+{
+  "abas": 8,
+  "celulas": 1040803,
+  "vazias": 256906,
+  "numericas": 623405,
+  "logicas": 17881,
+  "textos": 142611,
+  "linhas_incluindo_cabecalhos": {
+    "xl/worksheets/sheet1.xml": 14,
+    "xl/worksheets/sheet2.xml": 2401,
+    "xl/worksheets/sheet3.xml": 1081,
+    "xl/worksheets/sheet4.xml": 7201,
+    "xl/worksheets/sheet5.xml": 7,
+    "xl/worksheets/sheet6.xml": 4821,
+    "xl/worksheets/sheet7.xml": 6001,
+    "xl/worksheets/sheet8.xml": 4
+  }
+}
