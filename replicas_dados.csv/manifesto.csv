@@ -1,0 +1,3 @@
+"ordem","parte","bytes","md5","arquivo","total_bytes","md5_original"
+1,"parte_0001.part",20971520,"bd7e922d163ba0e0bcffd3a77185416a","replicas_dados.csv",34394127,"842bebe6b94559694c5c093437049659"
+2,"parte_0002.part",13422607,"cc734f87878b153ea064e1c31c46aa44","replicas_dados.csv",34394127,"842bebe6b94559694c5c093437049659"
