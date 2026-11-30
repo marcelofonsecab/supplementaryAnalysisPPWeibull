@@ -1,0 +1,102 @@
+$prioris
+[1] "Flat"  "Ramos"
+
+$betas
+     a    b
+1  1.0  1.0
+2 10.0  1.0
+3  1.0 10.0
+4  0.5  0.5
+
+$incluir_kl
+[1] TRUE
+
+$kl
+$kl$metodo
+[1] "MLE"
+
+$kl$concentracao
+[1] 4
+
+$kl$epsilon
+[1] 1e-06
+
+$kl$modo
+[1] "beta"
+
+$kl$n_pares
+[1] 1000
+
+$kl$seed
+[1] 2701
+
+
+$ramos
+NULL
+
+$prioris_personalizadas
+list()
+
+$limites
+$limites$forma
+[1]  0.05 20.00
+
+$limites$escala
+[1] 1e-02 1e+05
+
+
+$controle
+$controle$n_forma
+[1] 81
+
+$controle$n_escala
+[1] 101
+
+$controle$n_local
+[1] 51
+
+$controle$n_alpha
+[1] 51
+
+$controle$sd_local
+[1] 5
+
+$controle$faixa_borda
+[1] 0.03
+
+$controle$tolerancia_borda
+[1] 0.01
+
+
+$tempos
+[1]  5000 10000
+
+$nivel
+[1] 0.95
+
+$incluir_pooling
+[1] TRUE
+
+$desenho_priori
+Após a preventiva: n=20, falhas=10, censura=50%, tipo=direita
+
+$calcular_waic
+[1] FALSE
+
+$opcoes_graficos
+$opcoes_graficos$ordenar_por
+[1] "automatico"
+
+$opcoes_graficos$ordem
+[1] "crescente"
+
+
+$concentracoes_kl
+[1]  0.6  1.0  2.0  4.0 11.0
+
+$integracao_compartilhada
+[1] TRUE
+
+$guardar_ajustes
+[1] TRUE
+

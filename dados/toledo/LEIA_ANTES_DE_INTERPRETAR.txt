@@ -1,0 +1,14 @@
+Historico: primeiro evento do episodio inicial de cada motor selecionado.
+Atual: primeiro evento de cada episodio iniciado apos uma preventiva, com seguimento.
+Historico sorteado sem reposicao; atual selecionado por estratos de falha/censura.
+Tempos e indicadores observados preservados; nao foi criada censura artificial.
+A selecao depende do indicador de censura; a inferencia usual tem carater ilustrativo,
+condicional ao subconjunto escolhido, e nao corrige a selecao nem representa a frota.
+A verossimilhanca original assume independencia condicional entre episodios e
+censura nao informativa; essas hipoteses nao sao garantidas pelo desenho da selecao.
+CJ e IJ omitidas por escopo metodologico; mantidas Flat e Ramos.
+Semente: 2026
+n historico: 50
+n atual: 20
+Censura atual (%): 50
+Motores representados nos dois grupos: 4

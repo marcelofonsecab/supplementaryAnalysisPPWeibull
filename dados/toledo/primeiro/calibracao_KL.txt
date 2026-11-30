@@ -1,0 +1,46 @@
+List of 23
+ $ ok                           : logi TRUE
+ $ metodo                       : chr "MLE"
+ $ regra                        : chr "Reznik_2026_eq10"
+ $ direcao                      : chr "historico_para_atual"
+ $ objeto_KL                    : chr "distribuicoes_latentes_dos_tempos_de_vida"
+ $ n_historico                  : int 50
+ $ dimensao                     : int 2
+ $ divergencia                  : num 0.284
+ $ divergencia_media            : num 0.284
+ $ divergencia_q025             : num 0.284
+ $ divergencia_q975             : num 0.284
+ $ media_alpha_sem_regularizacao: num 0.0657
+ $ media_alpha                  : num 0.0657
+ $ regularizacao_beta_aplicada  : logi FALSE
+ $ a                            : num 0.263
+ $ b                            : num 3.74
+ $ variancia_escolhida          : num 0.0123
+ $ variabilidade_media_calibrada: num NA
+ $ configuracao                 :List of 6
+  ..$ metodo      : chr "MLE"
+  ..$ concentracao: num 4
+  ..$ epsilon     : num 1e-06
+  ..$ modo        : chr "beta"
+  ..$ n_pares     : int 1000
+  ..$ seed        : int 2701
+ $ estimativas                  :List of 2
+  ..$ atual    :List of 7
+  .. ..$ ok      : logi TRUE
+  .. ..$ forma   : num 1.75
+  .. ..$ escala  : num 18672
+  .. ..$ logpar  : num [1:2] 0.557 9.835
+  .. ..$ se      : num [1:2] 0.283 0.196
+  .. ..$ na_borda: logi FALSE
+  .. ..$ loglik  : num -109
+  ..$ historico:List of 7
+  .. ..$ ok      : logi TRUE
+  .. ..$ forma   : num 3.16
+  .. ..$ escala  : num 15979
+  .. ..$ logpar  : num [1:2] 1.15 9.68
+  .. ..$ se      : num [1:2] 0.1324 0.0536
+  .. ..$ na_borda: logi FALSE
+  .. ..$ loglik  : num -355
+ $ referencia                   : chr "Reznik (agosto/2026), The Optimal Discounting Parameter of the Power Prior under Predictive Log-Loss, eqs. (4) e (10)."
+ $ escopo                       : chr "Plug-in empirico; Beta e aplicacao sob censura sao extensoes, sem garantia de otimalidade do artigo."
+ $ interpretacao                : chr "Bayes empirico: dados atuais calibram o desconto e entram na verossimilhanca."

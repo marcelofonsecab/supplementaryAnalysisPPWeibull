@@ -1,0 +1,6 @@
+"conjunto","base","n","motores","falhas","censuras","censura_pct","semente"
+"original","historico",143,143,102,41,28.6713286713287,2026
+"original","atual",50,39,40,10,20,2026
+"reduzido","historico",50,50,35,15,30,2026
+"reduzido","atual",20,17,10,10,50,2026
+"reduzido","acervo",70,63,45,25,35.7142857142857,2026
