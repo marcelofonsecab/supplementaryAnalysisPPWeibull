@@ -9,7 +9,7 @@ Baixe o repositório (Code → Download ZIP) ou clone-o. No RStudio, abra a past
 ```r
 install.packages("ggplot2")
 ```
-
+ 
 Não é necessário Python para reconstruir os dados, executar as análises ou gerar as figuras e tabelas em R.
 
 ## 2. Reproduzir os resultados da simulação já publicados
